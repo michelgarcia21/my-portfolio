@@ -1,21 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xmlns:media="http://search.yahoo.com/mrss/">
     <title>Michel&#x27;s Digital Portfolio</title>
-    <link href="https://github.com/michelgarcia21/my-portfolio/feed.xml" rel="self" />
-    <link href="https://github.com/michelgarcia21/my-portfolio" />
+    <link href="https://michelgarcia21.github.io/my-portfolio/feed.xml" rel="self" />
+    <link href="https://michelgarcia21.github.io/my-portfolio" />
     <updated>2026-12-07T16:08:22-05:00</updated>
     <author>
         <name>Michel Garcia</name>
     </author>
-    <id>https://github.com/michelgarcia21/my-portfolio</id>
+    <id>https://michelgarcia21.github.io/my-portfolio</id>
 
     <entry>
         <title>Sigma Lambda Gamma Leadership</title>
         <author>
             <name>Michel Garcia</name>
         </author>
-        <link href="https://github.com/michelgarcia21/my-portfolio/slg-event-planning.html"/>
-        <id>https://github.com/michelgarcia21/my-portfolio/slg-event-planning.html</id>
+        <link href="https://michelgarcia21.github.io/my-portfolio/slg-event-planning/"/>
+        <id>https://michelgarcia21.github.io/my-portfolio/slg-event-planning/</id>
 
         <updated>2026-12-07T14:36:22-05:00</updated>
             <summary type="html">
@@ -37,15 +37,15 @@
 <h5 data-pm-slice="1 1 []">Annual Día de los Muertos Event</h5>
 <p>One of the events I am especially proud of is our annual Día de los Muertos celebration. Helping organize this event gave me the opportunity to support an event that celebrates Mexican culture and traditions while creating a space for students to learn, participate, and mingle. Coordinating an event like this required planning, communication, teamwork, and attention to detail. I had to collaborate with other organizations on campus and vendors. </p>
 <div class="gallery-wrapper"><div class="gallery" data-is-empty="false" data-translation="Add images" data-columns="3">
-<figure class="gallery__item"><a href="https://github.com/michelgarcia21/my-portfolio/media/posts/10/gallery/dia-pic.jpeg" data-size="3840x4800"><img loading="lazy" src="https://github.com/michelgarcia21/my-portfolio/media/posts/10/gallery/dia-pic-thumbnail.jpeg" alt="A man painting traditional Dia De Los Muertos makeup on an attendee. " width="720" height="900"></a></figure>
-<figure class="gallery__item"><a href="https://github.com/michelgarcia21/my-portfolio/media/posts/10/gallery/dia2.jpeg" data-size="4800x3840"><img loading="lazy" src="https://github.com/michelgarcia21/my-portfolio/media/posts/10/gallery/dia2-thumbnail.jpeg" alt="Members of the Omicron Zeta Chapter of Sigma Lambda Gamma National Sorority, Inc. " width="720" height="576"></a></figure>
+<figure class="gallery__item"><a href="https://michelgarcia21.github.io/my-portfolio/media/posts/10/gallery/dia-pic.jpeg" data-size="3840x4800"><img loading="lazy" src="https://michelgarcia21.github.io/my-portfolio/media/posts/10/gallery/dia-pic-thumbnail.jpeg" alt="A man painting traditional Dia De Los Muertos makeup on an attendee. " width="720" height="900"></a></figure>
+<figure class="gallery__item"><a href="https://michelgarcia21.github.io/my-portfolio/media/posts/10/gallery/dia2.jpeg" data-size="4800x3840"><img loading="lazy" src="https://michelgarcia21.github.io/my-portfolio/media/posts/10/gallery/dia2-thumbnail.jpeg" alt="Members of the Omicron Zeta Chapter of Sigma Lambda Gamma National Sorority, Inc. " width="720" height="576"></a></figure>
 </div></div>
 <h5 data-pm-slice="1 1 []">DIY Pouch Decorating Event</h5>
 <p>Another event I am proud of is our DIY Pouch decorating event that was part of the K Week schedule. This activity gave students an opportunity to be creative and meet other students. Planning this event involved organizing materials, preparing the activity, and coordinating responsibilities to help everything run smoothly. In addition, we partnered with Poppi to provide refreshments. It resulted in our largest event ever with over 100 attendees!</p>
 <div class="gallery-wrapper"><div class="gallery" data-is-empty="false" data-translation="Add images" data-columns="3">
-<figure class="gallery__item"><a href="https://github.com/michelgarcia21/my-portfolio/media/posts/10/gallery/IMG_0737.jpg" data-size="1290x1618"><img loading="lazy" src="https://github.com/michelgarcia21/my-portfolio/media/posts/10/gallery/IMG_0737-thumbnail.jpg" alt="A collage of our tabling board and members drinking Poppi" width="720" height="903"></a></figure>
-<figure class="gallery__item"><a href="https://github.com/michelgarcia21/my-portfolio/media/posts/10/gallery/IMG_1022.jpeg" data-size="4032x3024"><img loading="lazy" src="https://github.com/michelgarcia21/my-portfolio/media/posts/10/gallery/IMG_1022-thumbnail.jpeg" alt="Attendees socializing and making their pouch" width="720" height="540"></a></figure>
-<figure class="gallery__item"><a href="https://github.com/michelgarcia21/my-portfolio/media/posts/10/gallery/IMG_1017.jpeg" data-size="4032x3024"><img loading="lazy" src="https://github.com/michelgarcia21/my-portfolio/media/posts/10/gallery/IMG_1017-thumbnail.jpeg" alt="Attendees gathered around the materials table" width="720" height="540"></a></figure>
+<figure class="gallery__item"><a href="https://michelgarcia21.github.io/my-portfolio/media/posts/10/gallery/IMG_0737.jpg" data-size="1290x1618"><img loading="lazy" src="https://michelgarcia21.github.io/my-portfolio/media/posts/10/gallery/IMG_0737-thumbnail.jpg" alt="A collage of our tabling board and members drinking Poppi" width="720" height="903"></a></figure>
+<figure class="gallery__item"><a href="https://michelgarcia21.github.io/my-portfolio/media/posts/10/gallery/IMG_1022.jpeg" data-size="4032x3024"><img loading="lazy" src="https://michelgarcia21.github.io/my-portfolio/media/posts/10/gallery/IMG_1022-thumbnail.jpeg" alt="Attendees socializing and making their pouch" width="720" height="540"></a></figure>
+<figure class="gallery__item"><a href="https://michelgarcia21.github.io/my-portfolio/media/posts/10/gallery/IMG_1017.jpeg" data-size="4032x3024"><img loading="lazy" src="https://michelgarcia21.github.io/my-portfolio/media/posts/10/gallery/IMG_1017-thumbnail.jpeg" alt="Attendees gathered around the materials table" width="720" height="540"></a></figure>
 </div></div>
 <h4>Skills Demonstrated</h4>
 <ul>
@@ -66,8 +66,8 @@
         <author>
             <name>Michel Garcia</name>
         </author>
-        <link href="https://github.com/michelgarcia21/my-portfolio/hugo-workshop.html"/>
-        <id>https://github.com/michelgarcia21/my-portfolio/hugo-workshop.html</id>
+        <link href="https://michelgarcia21.github.io/my-portfolio/hugo-workshop/"/>
+        <id>https://michelgarcia21.github.io/my-portfolio/hugo-workshop/</id>
 
         <updated>2026-12-07T14:36:14-05:00</updated>
             <summary type="html">
@@ -92,10 +92,10 @@
 <h4>What I Learned</h4>
 <p data-pm-slice="1 1 []">This experience helped me understand the importance of communicating technical information effectively. Not everyone has the same level of experience with technology, so I had to consider how to explain concepts clearly and make the information useful for beginners. It also helped me build confidence in sharing technical knowledge with others.</p>
 <h4>Project Materials</h4>
-<figure class="post__image"><img loading="lazy" src="https://github.com/michelgarcia21/my-portfolio/media/posts/9/Screenshot-2026-12-07-at-2.49.31-PM.png" alt="Screenshot of a slide that compares HTML and CSS" width="1764" height="994" sizes="(max-width: 1920px) 100vw, 1920px" srcset="https://github.com/michelgarcia21/my-portfolio/media/posts/9/responsive/Screenshot-2026-12-07-at-2.49.31-PM-xs.png 640w ,https://github.com/michelgarcia21/my-portfolio/media/posts/9/responsive/Screenshot-2026-12-07-at-2.49.31-PM-sm.png 768w ,https://github.com/michelgarcia21/my-portfolio/media/posts/9/responsive/Screenshot-2026-12-07-at-2.49.31-PM-md.png 1024w ,https://github.com/michelgarcia21/my-portfolio/media/posts/9/responsive/Screenshot-2026-12-07-at-2.49.31-PM-lg.png 1366w ,https://github.com/michelgarcia21/my-portfolio/media/posts/9/responsive/Screenshot-2026-12-07-at-2.49.31-PM-xl.png 1600w ,https://github.com/michelgarcia21/my-portfolio/media/posts/9/responsive/Screenshot-2026-12-07-at-2.49.31-PM-2xl.png 1920w">
+<figure class="post__image"><img loading="lazy" src="https://michelgarcia21.github.io/my-portfolio/media/posts/9/Screenshot-2026-12-07-at-2.49.31-PM.png" alt="Screenshot of a slide that compares HTML and CSS" width="1764" height="994" sizes="(max-width: 1920px) 100vw, 1920px" srcset="https://michelgarcia21.github.io/my-portfolio/media/posts/9/responsive/Screenshot-2026-12-07-at-2.49.31-PM-xs.png 640w ,https://michelgarcia21.github.io/my-portfolio/media/posts/9/responsive/Screenshot-2026-12-07-at-2.49.31-PM-sm.png 768w ,https://michelgarcia21.github.io/my-portfolio/media/posts/9/responsive/Screenshot-2026-12-07-at-2.49.31-PM-md.png 1024w ,https://michelgarcia21.github.io/my-portfolio/media/posts/9/responsive/Screenshot-2026-12-07-at-2.49.31-PM-lg.png 1366w ,https://michelgarcia21.github.io/my-portfolio/media/posts/9/responsive/Screenshot-2026-12-07-at-2.49.31-PM-xl.png 1600w ,https://michelgarcia21.github.io/my-portfolio/media/posts/9/responsive/Screenshot-2026-12-07-at-2.49.31-PM-2xl.png 1920w">
 <figcaption>A slide I created to differentiate HTML and CSS</figcaption>
 </figure>
-<figure class="post__image"><img  src="https://github.com/michelgarcia21/my-portfolio/media/posts/9/CSS_Labeling_Activity-2.pdf" alt=""></figure><figure class="post__image"><img loading="lazy"  src="https://github.com/michelgarcia21/my-portfolio/media/posts/9/CSS_Labeling_Activity.pdf" alt=""></figure>
+<figure class="post__image"><img  src="https://michelgarcia21.github.io/my-portfolio/media/posts/9/CSS_Labeling_Activity-2.pdf" alt=""></figure><figure class="post__image"><img loading="lazy"  src="https://michelgarcia21.github.io/my-portfolio/media/posts/9/CSS_Labeling_Activity.pdf" alt=""></figure>
             ]]>
         </content>
     </entry>
@@ -104,8 +104,8 @@
         <author>
             <name>Michel Garcia</name>
         </author>
-        <link href="https://github.com/michelgarcia21/my-portfolio/resume.html"/>
-        <id>https://github.com/michelgarcia21/my-portfolio/resume.html</id>
+        <link href="https://michelgarcia21.github.io/my-portfolio/resume/"/>
+        <id>https://michelgarcia21.github.io/my-portfolio/resume/</id>
 
         <updated>2026-12-07T14:11:19-05:00</updated>
             <summary></summary>

@@ -1,70 +1,70 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<?xml-stylesheet type="text/xsl" href="https://github.com/michelgarcia21/my-portfolio/sitemap.xsl"?>
+<?xml-stylesheet type="text/xsl" href="https://michelgarcia21.github.io/my-portfolio/sitemap.xsl"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.sitemaps.org/schemas/sitemap/0.9 http://www.sitemaps.org/schemas/sitemap/0.9/sitemap.xsd" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
 <url>
-<loc>https://github.com/michelgarcia21/my-portfolio/</loc>
+<loc>https://michelgarcia21.github.io/my-portfolio/</loc>
 </url>
 <url>
-<loc>https://github.com/michelgarcia21/my-portfolio/about-me.html</loc>
+<loc>https://michelgarcia21.github.io/my-portfolio/about-me/</loc>
 <lastmod>2026-12-07T14:20:40-05:00</lastmod>
 </url>
 <url>
-<loc>https://github.com/michelgarcia21/my-portfolio/contact.html</loc>
+<loc>https://michelgarcia21.github.io/my-portfolio/contact/</loc>
 <lastmod>2026-12-07T16:03:44-05:00</lastmod>
 </url>
 <url>
-<loc>https://github.com/michelgarcia21/my-portfolio/hugo-workshop.html</loc>
+<loc>https://michelgarcia21.github.io/my-portfolio/hugo-workshop/</loc>
 <lastmod>2026-12-07T16:08:22-05:00</lastmod>
 <image:image>
-<image:loc>https://github.com/michelgarcia21/my-portfolio/media/posts/9/Screenshot-2026-12-07-at-2.49.31-PM.png</image:loc>
+<image:loc>https://michelgarcia21.github.io/my-portfolio/media/posts/9/Screenshot-2026-12-07-at-2.49.31-PM.png</image:loc>
 <image:title><![CDATA[Screenshot of a slide that compares HTML and CSS]]></image:title>
 </image:image>
 <image:image>
-<image:loc>https://github.com/michelgarcia21/my-portfolio/media/posts/9/CSS_Labeling_Activity-2.pdf</image:loc>
+<image:loc>https://michelgarcia21.github.io/my-portfolio/media/posts/9/CSS_Labeling_Activity-2.pdf</image:loc>
 <image:title><![CDATA[]]></image:title>
 </image:image>
 <image:image>
-<image:loc>https://github.com/michelgarcia21/my-portfolio/media/posts/9/CSS_Labeling_Activity.pdf</image:loc>
+<image:loc>https://michelgarcia21.github.io/my-portfolio/media/posts/9/CSS_Labeling_Activity.pdf</image:loc>
 <image:title><![CDATA[]]></image:title>
 </image:image>
 </url>
 <url>
-<loc>https://github.com/michelgarcia21/my-portfolio/portfolio.html</loc>
+<loc>https://michelgarcia21.github.io/my-portfolio/portfolio/</loc>
 <lastmod>2026-12-07T15:59:24-05:00</lastmod>
 <image:image>
-<image:loc>https://github.com/michelgarcia21/my-portfolio/media/posts/5/Screenshot-2026-12-07-at-1.39.52-PM.png</image:loc>
+<image:loc>https://michelgarcia21.github.io/my-portfolio/media/posts/5/Screenshot-2026-12-07-at-1.39.52-PM.png</image:loc>
 <image:title><![CDATA[]]></image:title>
 </image:image>
 <image:image>
-<image:loc>https://github.com/michelgarcia21/my-portfolio/media/posts/5/dia2.jpeg</image:loc>
+<image:loc>https://michelgarcia21.github.io/my-portfolio/media/posts/5/dia2.jpeg</image:loc>
 <image:title><![CDATA[]]></image:title>
 </image:image>
 </url>
 <url>
-<loc>https://github.com/michelgarcia21/my-portfolio/resume.html</loc>
+<loc>https://michelgarcia21.github.io/my-portfolio/resume/</loc>
 <lastmod>2026-12-07T14:11:19-05:00</lastmod>
 </url>
 <url>
-<loc>https://github.com/michelgarcia21/my-portfolio/slg-event-planning.html</loc>
+<loc>https://michelgarcia21.github.io/my-portfolio/slg-event-planning/</loc>
 <lastmod>2026-12-07T16:06:38-05:00</lastmod>
 <image:image>
-<image:loc>https://github.com/michelgarcia21/my-portfolio/media/posts/10/gallery/dia-pic-thumbnail.jpeg</image:loc>
+<image:loc>https://michelgarcia21.github.io/my-portfolio/media/posts/10/gallery/dia-pic-thumbnail.jpeg</image:loc>
 <image:title><![CDATA[A man painting traditional Dia De Los Muertos makeup on an attendee. ]]></image:title>
 </image:image>
 <image:image>
-<image:loc>https://github.com/michelgarcia21/my-portfolio/media/posts/10/gallery/dia2-thumbnail.jpeg</image:loc>
+<image:loc>https://michelgarcia21.github.io/my-portfolio/media/posts/10/gallery/dia2-thumbnail.jpeg</image:loc>
 <image:title><![CDATA[Members of the Omicron Zeta Chapter of Sigma Lambda Gamma National Sorority, Inc. ]]></image:title>
 </image:image>
 <image:image>
-<image:loc>https://github.com/michelgarcia21/my-portfolio/media/posts/10/gallery/IMG_0737-thumbnail.jpg</image:loc>
+<image:loc>https://michelgarcia21.github.io/my-portfolio/media/posts/10/gallery/IMG_0737-thumbnail.jpg</image:loc>
 <image:title><![CDATA[A collage of our tabling board and members drinking Poppi]]></image:title>
 </image:image>
 <image:image>
-<image:loc>https://github.com/michelgarcia21/my-portfolio/media/posts/10/gallery/IMG_1022-thumbnail.jpeg</image:loc>
+<image:loc>https://michelgarcia21.github.io/my-portfolio/media/posts/10/gallery/IMG_1022-thumbnail.jpeg</image:loc>
 <image:title><![CDATA[Attendees socializing and making their pouch]]></image:title>
 </image:image>
 <image:image>
-<image:loc>https://github.com/michelgarcia21/my-portfolio/media/posts/10/gallery/IMG_1017-thumbnail.jpeg</image:loc>
+<image:loc>https://michelgarcia21.github.io/my-portfolio/media/posts/10/gallery/IMG_1017-thumbnail.jpeg</image:loc>
 <image:title><![CDATA[Attendees gathered around the materials table]]></image:title>
 </image:image>
 </url>
